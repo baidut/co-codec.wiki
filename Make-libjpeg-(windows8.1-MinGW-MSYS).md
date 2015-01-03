@@ -2,7 +2,6 @@ related links
  * [download MSYS](http://downloads.sourceforge.net/mingw/MSYS-1.0.11.exe)
  * [download libjpeg](http://www.ijg.org/)
 
-
 Install MSYS
 ============
 
@@ -15,7 +14,7 @@ If you have installed mingw, select the install directory when the post-install 
 Make libjpeg
 ============
 
-open MSYS (rxvt), switch to the directory of jpeg-9a, then input `./configure`
+open an MSYS shell, switch to the directory of jpeg-9a, then input `./configure`
 ```
 John@YINGZHENQIANG /e/github/co-codec/imageCompression/jpeg-9a
 $ ./configure
@@ -99,3 +98,13 @@ n 'exit' [enabled by default]
   CCLD     wrjpgcom.exe
 make[1]: Leaving directory `/e/github/co-codec/imageCompression/jpeg-9a'
                    /e/github/co-codec/imageCompression/jpeg-9a
+```
+
+now, goto directory `.libs`!
+
+reference
+ * [jconfig.h是做什么用的?](http://bbs.csdn.net/topics/190104186)
+ * [MinGW 编译zlib、libpng、libjpeg等](http://blog.csdn.net/akof1314/article/details/17034887) 
+ * [MinGW 如何编译 libiconv,libz,libjpeg…](http://www.gaia-gis.it/spatialite-2.4.0-3/mingw_how_to.html)[原文](http://www.cnblogs. * com/loongfee/archive/2011/11/30/2268991.html)
+ * [BMP转JPG（法一）VS2005环境下采用makefile编译、使用libjpeg.lib函数库](http://blog.csdn.net/chenyujing1234/article/details/7494755)
+ * [Windows下的新玩具 MSYS](http://zealotds.iteye.com/blog/1052310)
