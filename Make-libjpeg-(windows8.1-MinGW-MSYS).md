@@ -107,4 +107,7 @@ reference
  * [MinGW 编译zlib、libpng、libjpeg等](http://blog.csdn.net/akof1314/article/details/17034887) 
  * [MinGW 如何编译 libiconv,libz,libjpeg…](http://www.gaia-gis.it/spatialite-2.4.0-3/mingw_how_to.html)[原文](http://www.cnblogs. * com/loongfee/archive/2011/11/30/2268991.html)
  * [BMP转JPG（法一）VS2005环境下采用makefile编译、使用libjpeg.lib函数库](http://blog.csdn.net/chenyujing1234/article/details/7494755)
+
+read more
  * [Windows下的新玩具 MSYS](http://zealotds.iteye.com/blog/1052310)
+ * [MSYS的安装和使用](http://www.cnblogs.com/feisky/archive/2010/03/23/1692622.html)

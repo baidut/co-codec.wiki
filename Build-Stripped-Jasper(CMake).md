@@ -1,5 +1,6 @@
  * [download cmake Win32 Installer cmake-3.1.0-win32-x86.exe](http://www.cmake.org/download/)
  * [cmake使用入门](http://jiyeqian.is-programmer.com/2011/7/4/cmake_tutorial.27813.html)
+ * [CMake的使用](http://www.cppblog.com/tx7do/archive/2010/08/19/124000.html)
 
 ```
 Microsoft Windows [版本 6.3.9600]
