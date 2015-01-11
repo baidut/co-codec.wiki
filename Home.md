@@ -32,7 +32,7 @@ Error correction  ──> transmit quickly, contain many valid code words and ca
 另外，除了传输方面，编码技术也使得信息能够高效地存储。所谓高存储性能即能够存储更多的信息以及能够有效读出信息。
 首先需要对原始文件进行编码，去除其中的冗余信息，这里就用到了信源编码技术；其次需要追加冗余信息以提高信息的稳定性，如磁盘冗余阵列的引入，这里用到了一些信道编码的技术。
 
-<a href='https://www.processon.com/view/549e6966e4b0db99263bf37b'><img src ='images/codec_classification.png'/></a>
+<a href='https://www.processon.com/view/549e6966e4b0db99263bf37b'><img src ='images/codec-classification.png'/></a>
 [编辑图片](https://www.processon.com/mind/549e6966e4b0db99263bf37b)
 
 

@@ -13,11 +13,11 @@
 
 [issue:添加新的帧类型标记](https://github.com/baidut/co-codec/issues/1)
 
-<img src='/images/jpeg_frame_type.jpg'>
+<img src='/images/jpeg-frame-type.jpg'>
 
 注：这里的X应该是十六进制的含义(HEX) 见标准文档P36/186 Table B.1 – Marker code assignments 
 
-<!-- <img src='/images/jpeg_scan_type.jpg'> -->
+<!-- <img src='/images/jpeg-scan-type.jpg'> -->
 
 `X’FF02’ through X’FFBF’ RES Reserved`FF02到FFBF都是保留marker，可以从这里选，为了匹配扫描类型，这里选择了
 
