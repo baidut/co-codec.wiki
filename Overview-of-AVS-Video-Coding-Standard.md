@@ -1,7 +1,7 @@
 	author: Houqiang LI, Hui LIU
 	University of Science and Technology of China, Hefei
 
-	1. Introduction
+1. Introduction
 ===============
 
 Since the early 1990s, significant advances in digital video processing and communication technologies have enabled the dream of many applications. With the widspread deployment of applications and services such as digital television, video conferencing, Internet DVD-video, video compression has become an essential component of multimedia and communication technology, and has bridged the gap between a huge amount of visual data needed transmission/storage and limited bandwidth of communication channel or limited size of storage. During the past two decades, digital video compression technologies have fundamentally changed the way we create, communicate, and consume visual information.
