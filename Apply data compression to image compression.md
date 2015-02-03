@@ -60,6 +60,34 @@ main
               └─ m_pImage->ReconstructRegion(bmh,rr)   ──> ReconstructRegion interface
 ```
 
+
+基本步骤
+ 1. 定位熵编码相关的类
+ 1. 分析熵编码模块的调用关系
+ 1. 封装框架
+
+
+调用的方法有：
+ * m_pScan->StartMCURow()   return m_pParser->StartMCURow();
+ * m_pScan->ParseMCU()      return m_pParser->ParseMCU();
+ * scan->WriteMCU()         return m_pParser->WriteMCU();
+ * m_pScan->Flush()                m_pParser->Flush(true);
+
+看scan被谁调用了
+// 需要实现方法
+scan的那些方法被调用了
+ 
+
+成员的相关方法需要实现
+class EntropyParser   *m_pParser;
+通过看一个最简单的parser的实现了解如何对ANS进行封装
+
+分析scan中调用了m_pParser->WriteFrameType(io);的情况
+
+定位熵编码相关的类，分析其关系
+熵编码解析器为基类，提供接口
+各类扫描熵编码器提供熵编码的实现，被Scan调用，需要实现方法，
+
 NOTES
 =====
 

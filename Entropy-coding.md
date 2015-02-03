@@ -30,3 +30,16 @@
 
  * [Range encoding](http://en.wikipedia.org/wiki/Range_encoding)将二进制编码推广到N进制编码
  * [quasi-arithmetic coding](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=253140)类算术编码
+
+
+对实验数据的分析：
+
+输入为二进制的情形，如果0和1的概率差很大，由于会产生很多连续的0或1，适合用游程编码；如果0和1的概率接近，则适合进行算术编码或者ANS编码，
+
+各种编码的压缩性能benchmark
+
+编码的matlab实现，
+上下文信息的利用
+
+对01是不对称的，1越多越利于压缩，1不会引起精度溢出问题？
+
